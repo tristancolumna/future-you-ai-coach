@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future You AI Coach™ · Prompt Studio</title>
+  <meta name="description" content="Build a personalized AI coach modeled after your future self using structured prompts, templates, and workflows." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#prompt-hero" class="logo">
+        <span class="logo-mark">⏩</span>
+        <span class="logo-text">Future You <span class="logo-highlight">AI Coach™</span></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="#what-is">What it is</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#why-this-works">Why it works</a>
+        <a href="#build-coach">Build your coach</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#account" class="nav-cta">Sign in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Landing Page / Prompt Studio Hero -->
+    <section id="prompt-hero" class="hero">
+      <div class="hero-layer hero-gradient"></div>
+      <div class="hero-layer hero-noise"></div>
+      <div class="hero-layer hero-orbit"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy reveal reveal-up">
+          <p class="hero-kicker">Introducing · Future You AI Coach™</p>
+          <h1>Prompt Studio</h1>
+          <p class="hero-subtitle">
+            Premium AI prompts for creators, artists, entrepreneurs, and innovators who want an AI coach that thinks like their future self.
+          </p>
+          <div class="hero-actions">
+            <a href="#what-is" class="btn btn-primary hero-cta">
+              Get Started
+              <span class="btn-glow"></span>
+            </a>
+            <button class="btn btn-ghost" type="button" data-scroll="#pricing">
+              View Pricing
+            </button>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-badge">Build once · Coach forever</span>
+            <span class="hero-meta-text">Structured prompts · Identity modeling · Reusable workflows</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-right">
+          <div class="hero-card card card-bg-hero">
+            <p class="hero-card-label">Live Preview · Future You</p>
+            <h3 class="hero-card-title">“Here’s what the version of you 12 months from now would do.”</h3>
+            <ul class="hero-card-list">
+              <li><span>01</span> Clarify your future identity profile</li>
+              <li><span>02</span> Architect long-term aligned prompts</li>
+              <li><span>03</span> Convert decisions into repeatable workflows</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <span class="hero-scroll-dot"></span>
+        <span class="hero-scroll-text">Scroll</span>
+      </div>
+    </section>
+
+    <!-- 2. What Is Your Future AI Coach™? -->
+    <section id="what-is" class="section">
+      <div class="container two-column">
+        <div class="column-left reveal reveal-left">
+          <p class="eyebrow">What Is Your Future AI Coach™?</p>
+          <h2>Turn your future self into a strategic AI partner.</h2>
+          <p class="section-lede">
+            Future You AI Coach™ is a digital system that lets you model your future self, then encode that identity into a private AI coach using
+            structured prompts, templates, and workflows.
+          </p>
+          <p>
+            Instead of talking to a generic chatbot, you’ll design a coach that understands your values, your goals, your constraints, and the person
+            you’re becoming — then uses that model to guide your daily decisions.
+          </p>
+          <ul class="highlight-list">
+            <li>Capture your future self’s mindset, standards, and decision rules.</li>
+            <li>Design reusable prompt stacks for creativity, strategy, and reflection.</li>
+            <li>Connect long-term vision to what you do in the next 60 minutes.</li>
+            <li>Keep your coach private, consistent, and fully under your control.</li>
+          </ul>
+        </div>
+        <div class="column-right reveal reveal-right">
+          <article class="card card-bg-1">
+            <h3>From scattered chats to a single coherent system.</h3>
+            <p>
+              You’ll build a living “Future You OS” — a prompt system that remembers who you’re becoming and helps you act accordingly, session after session.
+            </p>
+            <ul class="mini-metrics">
+              <li><span>01</span> Identity blueprint</li>
+              <li><span>02</span> Voice & constraints</li>
+              <li><span>03</span> Scenario playbooks</li>
+              <li><span>04</span> Daily reflection loops</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Who This Is For -->
+    <section id="who-for" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <p class="eyebrow">Who This Is For</p>
+          <h2>For builders, thinkers, and quietly ambitious humans.</h2>
+          <p class="section-description">
+            Future You AI Coach™ is for people who don’t just want answers from AI — they want alignment with who they’re becoming.
+          </p>
+        </header>
+        <div class="card-grid">
+          <article class="card card-bg-2 reveal reveal-up">
+            <h3>Creators & solopreneurs</h3>
+            <p>Ship more consistently, make sharper bets, and avoid burnout while building your body of work.</p>
+          </article>
+          <article class="card card-bg-3 reveal reveal-up">
+            <h3>Startup founders</h3>
+            <p>Stress-test decisions, explore scenarios, and keep execution aligned with your long-term thesis.</p>
+          </article>
+          <article class="card card-bg-4 reveal reveal-up">
+            <h3>Knowledge workers & operators</h3>
+            <p>Turn chaotic task lists into focused, high-leverage work guided by your future self’s priorities.</p>
+          </article>
+          <article class="card card-bg-5 reveal reveal-up">
+            <h3>Students & lifelong learners</h3>
+            <p>Design a coach that helps you learn faster, think deeper, and choose projects that compound.</p>
+          </article>
+          <article class="card card-bg-6 reveal reveal-up">
+            <h3>Coaches, consultants & strategists</h3>
+            <p>Blend your own frameworks with AI so every client and project benefits from your best thinking.</p>
+          </article>
+          <article class="card card-bg-7 reveal reveal-up">
+            <h3>Builders of all kinds</h3>
+            <p>Anyone who wants an always-on strategic partner that remembers the future you’re aiming at.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. How This Works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <p class="eyebrow">How This Works</p>
+          <h2>Four structured phases to engineer your future self in AI.</h2>
+          <p class="section-description">
+            You’ll move from fuzzy aspirations to a precise, repeatable AI coaching system — without needing to be a prompt engineer.
+          </p>
+        </header>
+
+        <ol class="step-grid">
+          <li class="step-card card card-bg-3 reveal reveal-up">
+            <div class="step-index">01</div>
+            <h3>Model your future identity</h3>
+            <p>
+              Clarify the version of you 12–36 months from now: beliefs, standards, constraints, environment, and non-negotiables. Turn this into a
+              structured identity blueprint.
+            </p>
+            <div class="step-chip">Identity modeling prompts</div>
+          </li>
+
+          <li class="step-card card card-bg-4 reveal reveal-up">
+            <div class="step-index">02</div>
+            <h3>Architect your AI coach</h3>
+            <p>
+              Use our templates to define your coach’s role, tone, red lines, and decision frameworks. Encode how your coach should challenge, support,
+              and redirect you.
+            </p>
+            <div class="step-chip">Coach persona templates</div>
+          </li>
+
+          <li class="step-card card card-bg-5 reveal reveal-up">
+            <div class="step-index">03</div>
+            <h3>Build prompt stacks & workflows</h3>
+            <p>
+              Stack prompts for ideation, planning, execution, and reflection into guided flows that you can reuse for launches, deep work sessions,
+              and weekly reviews.
+            </p>
+            <div class="step-chip">Reusable prompt workflows</div>
+          </li>
+
+          <li class="step-card card card-bg-6 reveal reveal-up">
+            <div class="step-index">04</div>
+            <h3>Plug into your daily rhythm</h3>
+            <p>
+              Embed your coach into your calendar blocks, sprints, and journaling so your future self is present every time you sit down to work.
+            </p>
+            <div class="step-chip">Future You operating system</div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Why This Works -->
+    <section id="why-this-works" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <p class="eyebrow">Why This Works</p>
+          <h2>Grounded in identity, not just information.</h2>
+          <p class="section-description">
+            Real change doesn’t come from more tips. It comes from acting as the person you’re becoming — consistently. Future You AI Coach™ helps you do exactly that.
+          </p>
+        </header>
+
+        <div class="card-grid three">
+          <article class="card card-bg-4 reveal reveal-up">
+            <h3>Identity-based behavior change</h3>
+            <p>
+              When you make decisions as your future self, you bypass the stories and excuses of the present. Your coach nudges you toward identity-consistent actions, one choice at a time.
+            </p>
+          </article>
+          <article class="card card-bg-5 reveal reveal-up">
+            <h3>Cognitive offloading with guardrails</h3>
+            <p>
+              AI is incredible at generating options, but terrible at setting your values. By encoding your constraints and standards up front, you get creative breadth with principled boundaries.
+            </p>
+          </article>
+          <article class="card card-bg-6 reveal reveal-up">
+            <h3>Evidence-backed reflection loops</h3>
+            <p>
+              Reflection turns experience into insight. Guided weekly and monthly reviews help you notice patterns, tighten feedback loops, and upgrade your future-self model over time.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. What This Means For You -->
+    <section id="what-this-means" class="section">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <p class="eyebrow">What This Means For You</p>
+          <h2>No more generic advice. Only future-aligned decisions.</h2>
+        </header>
+
+        <div class="meaning-grid">
+          <article class="card card-bg-5 reveal reveal-left">
+            <h3>No more…</h3>
+            <ul class="icon-list negative">
+              <li>Blank-chat GPT sessions that go nowhere.</li>
+              <li>Overwhelm from endless threads, docs, and notes.</li>
+              <li>Short-term hacks that ignore long-term trade-offs.</li>
+              <li>Plans that look good on paper but die on day three.</li>
+              <li>Feeling like AI makes more noise than signal.</li>
+            </ul>
+          </article>
+          <article class="card card-bg-6 reveal reveal-right">
+            <h3>Instead you get…</h3>
+            <ul class="icon-list positive">
+              <li>A private AI coach that thinks like your future self.</li>
+              <li>Prompt workflows tailored to your goals and constraints.</li>
+              <li>Clarity on what actually matters this week and today.</li>
+              <li>Momentum from compounding, identity-aligned actions.</li>
+              <li>A system you can refine every quarter as you grow.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. What People Say -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <p class="eyebrow">What People Say</p>
+          <h2>Stories from early builders of their Future You.</h2>
+        </header>
+
+        <div class="card-grid testimonials-grid">
+          <article class="card card-bg-2 testimonial-card reveal reveal-up">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “This turned ChatGPT from a clever toy into an actual partner. My ‘future founder’ coach now sits beside me for every sprint and launch.”
+            </p>
+            <p class="testimonial-meta">
+              <span class="testimonial-name">Riya · Product founder</span>
+            </p>
+          </article>
+
+          <article class="card card-bg-3 testimonial-card reveal reveal-up">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “The identity prompts alone were worth it. I finally have a clear picture of where I’m headed — and a coach that keeps me honest.”
+            </p>
+            <p class="testimonial-meta">
+              <span class="testimonial-name">Alex · Creator & writer</span>
+            </p>
+          </article>
+
+          <article class="card card-bg-4 testimonial-card reveal reveal-up">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “I use my Future You coach for quarterly planning, difficult conversations, and weekly reviews. It feels like a wiser version of me on demand.”
+            </p>
+            <p class="testimonial-meta">
+              <span class="testimonial-name">Mel · Operations leader</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Build Your Private AI Coach -->
+    <section id="build-coach" class="section">
+      <div class="container">
+        <header class="section-header reveal reveal-up">
+          <p class="eyebrow">Build Your Private AI Coach</p>
+          <h2>A complete system for engineering your future self into AI.</h2>
+          <p class="section-description">
+            Everything is designed so you can plug into your favorite AI tool and start coaching sessions in minutes — no complex setup required.
+          </p>
+        </header>
+
+        <div class="card-grid">
+          <article class="card card-bg-3 reveal reveal-up">
+            <h3>Identity Modeling Engine</h3>
+            <p>Guided prompts to define your future self’s beliefs, external constraints, and non-negotiables — captured in a structured blueprint.</p>
+            <ul class="feature-list">
+              <li>Future narrative & anti-goals</li>
+              <li>Values, boundaries, and trade-offs</li>
+              <li>Context-aware decision filters</li>
+            </ul>
+          </article>
+
+          <article class="card card-bg-4 reveal reveal-up">
+            <h3>Coach Persona Architect</h3>
+            <p>Templates to set your coach’s tone, challenge level, escalation rules, and how it should respond when you’re off-track.</p>
+            <ul class="feature-list">
+              <li>Multiple coach “modes” (calm, direct, tactical)</li>
+              <li>Red-line rules & refusal behaviors</li>
+              <li>Scenario-specific personas</li>
+            </ul>
+          </article>
+
+          <article class="card card-bg-5 reveal reveal-up">
+            <h3>Prompt Stacks & Workflows</h3>
+            <p>Ready-made flows for ideation, decisions, planning, and reflection that you can customize to your work and tools.</p>
+            <ul class="feature-list">
+              <li>Deep work session companion</li>
+              <li>Launch & campaign design flows</li>
+              <li>Weekly, monthly & quarterly reviews</li>
+            </ul>
+          </article>
+
+          <article class="card card-bg-6 reveal reveal-up">
+            <h3>Scenario Simulator</h3>
+            <p>Use your coach to rehearse difficult conversations, risky bets, and alternate futures — before you commit in the real world.</p>
+            <ul class="feature-list">
+              <li>Pre-mortems & consequence mapping</li>
+              <li>Best / worst / most-likely scenarios</li>
+              <li>Decision playbooks you can reuse</li>
+            </ul>
+          </article>
+
+          <article class="card card-bg-7 reveal reveal-up">
+            <h3>Private Knowledge Vault</h3>
+            <p>Connect your own notes, docs, and resources so your coach speaks in your language, with your examples — not generic ones.</p>
+            <ul class="feature-list">
+              <li>Personal examples & stories</li>
+              <li>Project archives & reference docs</li>
+              <li>Secure, local-first workflows</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Pricing -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <header class="section-header center reveal reveal-up">
+          <p class="eyebrow">Pricing</p>
+          <h2>Invest once. Reuse your Future You coach every day.</h2>
+          <p class="section-description">
+            Simple, transparent pricing. No monthly subscription. You own the prompts, workflows, and systems you create.
+          </p>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="card price-card card-bg-3 reveal reveal-up">
+            <p class="price-tier">Starter</p>
+            <p class="price-tag">
+              <span class="price-amount">$39</span>
+              <span class="price-frequency">one-time</span>
+            </p>
+            <p class="price-note">For curious explorers who want a guided way to start.</p>
+            <ul class="feature-list">
+              <li>Core identity modeling prompts</li>
+              <li>Single Future You coach persona</li>
+              <li>Essential prompt stacks & workflows</li>
+              <li>Lifetime access to updates on this tier</li>
+            </ul>
+            <a href="#account" class="btn btn-outline full-width">Start with Starter</a>
+          </article>
+
+          <article class="card price-card price-card-featured card-bg-4 reveal reveal-up">
+            <div class="price-badge">Most popular</div>
+            <p class="price-tier">Creator</p>
+            <p class="price-tag">
+              <span class="price-amount">$79</span>
+              <span class="price-frequency">one-time</span>
+            </p>
+            <p class="price-note">For serious builders who want a full Future You operating system.</p>
+            <ul class="feature-list">
+              <li>Everything in Starter</li>
+              <li>Multiple coach personas & modes</li>
+              <li>Launch, deep work & review workflows</li>
+              <li>Scenario simulator templates</li>
+              <li>Future You quarterly reset ritual</li>
+            </ul>
+            <a href="#account" class="btn btn-primary full-width">Get the Creator system</a>
+          </article>
+
+          <article class="card price-card card-bg-5 reveal reveal-up">
+            <p class="price-tier">Studio</p>
+            <p class="price-tag">
+              <span class="price-amount">$249</span>
+              <span class="price-frequency">team license</span>
+            </p>
+            <p class="price-note">For small teams, studios, and client-service pros.</p>
+            <ul class="feature-list">
+              <li>Team-adapted identity & coach prompts</li>
+              <li>Client-ready workshop & onboarding flows</li>
+              <li>Usage guidelines for teams & clients</li>
+              <li>License for up to 5 people</li>
+            </ul>
+            <a href="#account" class="btn btn-outline full-width">Talk to your future studio</a>
+          </article>
+        </div>
+
+        <p class="pricing-footnote reveal reveal-up">
+          All plans are digital and self-paced. Use them with your preferred AI tools — ChatGPT, Claude, Gemini, or any model that supports system prompts.
+        </p>
+      </div>
+    </section>
+
+    <!-- 10. Sign Up / Log In -->
+    <section id="account" class="section auth-section">
+      <div class="container">
+        <header class="section-header center reveal reveal-up">
+          <p class="eyebrow">Sign Up / Log In</p>
+          <h2>Access your Future You AI Coach™ workspace.</h2>
+          <p class="section-description">
+            Create a free account now. Your details are stored locally in your browser while the full backend launches.
+          </p>
+        </header>
+
+        <div class="auth-layout">
+          <div class="card card-bg-7 auth-panel reveal reveal-left" id="auth-panel">
+            <div class="auth-tabs">
+              <button class="auth-tab active" data-auth-target="login" type="button">Log In</button>
+              <button class="auth-tab" data-auth-target="signup" type="button">Sign Up</button>
+            </div>
+
+            <form id="login-form" class="auth-form active" autocomplete="on">
+              <div class="auth-group">
+                <label for="login-email">Email</label>
+                <input id="login-email" type="email" name="email" placeholder="you@futureyou.co" required />
+              </div>
+              <div class="auth-group">
+                <label for="login-password">Password</label>
+                <input id="login-password" type="password" name="password" placeholder="••••••••" minlength="6" required />
+              </div>
+              <button type="submit" class="btn btn-primary full-width">Log In</button>
+              <p class="auth-hint">Using this for the first time? Switch to “Sign Up” to create your local account.</p>
+            </form>
+
+            <form id="signup-form" class="auth-form" autocomplete="on">
+              <div class="auth-group">
+                <label for="signup-email">Email</label>
+                <input id="signup-email" type="email" name="email" placeholder="you@futureyou.co" required />
+              </div>
+              <div class="auth-group">
+                <label for="signup-password">Password</label>
+                <input id="signup-password" type="password" name="password" placeholder="At least 6 characters" minlength="6" required />
+              </div>
+              <div class="auth-group">
+                <label for="signup-confirm">Confirm password</label>
+                <input id="signup-confirm" type="password" name="confirmPassword" placeholder="Repeat your password" minlength="6" required />
+              </div>
+              <button type="submit" class="btn btn-primary full-width">Create free workspace</button>
+              <p class="auth-hint">Your credentials are stored only in this browser using localStorage.</p>
+            </form>
+
+            <p id="auth-message" class="auth-message" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="card card-bg-8 dashboard hidden reveal reveal-right" id="dashboard">
+            <div class="dashboard-header">
+              <div>
+                <p class="dashboard-label">You’re logged in as</p>
+                <h3 class="dashboard-email">
+                  <span id="dashboard-email"></span>
+                </h3>
+              </div>
+              <button type="button" class="btn btn-ghost small" id="logout-btn">Log out</button>
+            </div>
+
+            <div class="dashboard-body">
+              <div class="dashboard-pill-row">
+                <span class="pill">Session-ready</span>
+                <span class="pill pill-soft">Private & local</span>
+              </div>
+
+              <div class="dashboard-grid">
+                <article class="dashboard-card">
+                  <h4>Start a Future You session</h4>
+                  <p>Copy your identity blueprint and coach persona into your favorite AI tool to begin a new coaching session.</p>
+                  <button type="button" class="btn btn-outline small">Open Prompt Studio</button>
+                </article>
+
+                <article class="dashboard-card">
+                  <h4>Run a weekly review</h4>
+                  <p>Use the reflection prompts to review your week, tighten feedback loops, and update your future-self model.</p>
+                  <button type="button" class="btn btn-outline small">View review workflow</button>
+                </article>
+
+                <article class="dashboard-card">
+                  <h4>Design a new workflow</h4>
+                  <p>Turn a recurring task — launches, writing, deep work — into a saved prompt stack your coach can run on demand.</p>
+                  <button type="button" class="btn btn-outline small">Create workflow</button>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Footer -->
+  <footer id="footer" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo footer-logo">
+          <span class="logo-mark">⏩</span>
+          <span class="logo-text">Future You <span class="logo-highlight">AI Coach™</span></span>
+        </div>
+        <p class="footer-copy">
+          Build a private AI coach modeled after your future self. Less noise. More aligned action.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-column">
+          <p class="footer-heading">Product</p>
+          <a href="#what-is">What it is</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-heading">Experience</p>
+          <a href="#who-for">Who it’s for</a>
+          <a href="#testimonials">Stories</a>
+          <a href="#account">Sign up / Log in</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-meta">© <span id="footer-year"></span> Future You AI Coach™. All rights reserved.</p>
+        <p class="footer-meta subtle">Built for the version of you who already did the work.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
